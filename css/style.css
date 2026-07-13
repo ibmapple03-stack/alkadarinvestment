@@ -278,11 +278,11 @@ button, input, textarea{ font-family: inherit; font-size: 1rem; }
 .card .icon svg{ width:26px; height:26px; stroke: var(--gold); fill:none; }
 .card h3{ font-size: 1.05rem; text-transform: uppercase; margin-bottom:.6rem; }
 .card p{ color:#555; font-size:.94rem; margin-bottom:0; }
-.card ul{ margin-top:.75rem; }
-.card ul li{
+.card ul:not(.check-list){ margin-top:.75rem; }
+.card ul:not(.check-list) li{
   font-size:.88rem; color:#555; padding-left:1.1rem; position:relative; margin-bottom:.35rem;
 }
-.card ul li::before{
+.card ul:not(.check-list) li::before{
   content:"›"; position:absolute; left:0; color: var(--gold-dark); font-weight:700;
 }
 
