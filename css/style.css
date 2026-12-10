@@ -531,6 +531,10 @@ button, input, textarea{ font-family: inherit; font-size: 1rem; }
   display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:.75rem;
   font-size:.78rem; color: rgba(255,255,255,.5);
 }
+.footer-credit{
+  font-size:.75rem; color: rgba(255,255,255,.45); text-align:center;
+  padding: 0 0 var(--space-2);
+}
 .footer-disclaimer{
   font-size:.75rem; color: rgba(255,255,255,.45);
   padding: var(--space-3) 0; border-top: 1px solid rgba(255,255,255,.08);
